@@ -244,13 +244,6 @@ body
     <ul>
 
         <li>
-            <a href="../Pages/users.php">
-                <i class="fas fa-user-gear"></i>
-                Users
-            </a>
-        </li>
-
-        <li>
             <a href="../logout.php">
                 <i class="fas fa-right-from-bracket"></i>
                 Logout
